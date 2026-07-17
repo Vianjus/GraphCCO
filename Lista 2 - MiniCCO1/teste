@@ -1,0 +1,35 @@
+# Teste 1
+./minicco 10 1.0 3.0 10
+mv -f segmentos.csv segmentos_N10_G3_M10.csv
+python3 visualizar.py segmentos_N10_G3_M10.csv \
+  --raio 1.0 \
+  --exportar arvore_N10_G3_M10.png
+
+# Teste 2
+./minicco 30 1.0 3.0 20
+mv -f segmentos.csv segmentos_N30_G3_M20.csv
+python3 visualizar.py segmentos_N30_G3_M20.csv \
+  --raio 1.0 \
+  --exportar arvore_N30_G3_M20.png 
+
+
+# Teste 3
+./minicco 50 1.0 3.0 20
+mv -f segmentos.csv segmentos_N50_G3_M20.csv
+python3 visualizar.py segmentos_N50_G3_M20.csv \
+  --raio 1.0 \
+  --exportar arvore_N50_G3_M20.png
+
+# Teste 4
+./minicco 50 1.0 2.7 20
+mv -f segmentos.csv segmentos_N50_G27_M20.csv
+python3 visualizar.py segmentos_N50_G27_M20.csv \
+  --raio 1.0 \
+  --exportar arvore_N50_G27_M20.png
+
+# Teste 5
+./minicco 50 1.0 3.0 50
+mv -f segmentos.csv segmentos_N50_G3_M50.csv
+python3 visualizar.py segmentos_N50_G3_M50.csv \
+  --raio 1.0 \
+  --exportar arvore_N50_G3_M50.png
