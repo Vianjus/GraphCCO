@@ -14,6 +14,8 @@
 #include <cstdlib>
 #include <cstdio>
 #include <ctime>
+#include <algorithm>
+#include <string>
 
 constexpr double EPS = 1e-9;
 constexpr double PI = 3.14159265358979323846;
